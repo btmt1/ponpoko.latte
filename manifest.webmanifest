@@ -1,0 +1,15 @@
+{
+  "name": "ぽんぽこのカフェラテを止めるな！",
+  "short_name": "ぽんぽこのカフェラテを止めるな！",
+  "id": "com.example.gamename",
+  "description": "カフェラテをこぼさないよう持ち帰ろう。",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": [{
+        "src": "gf010107.png.png",
+        "sizes": "512x512"
+      }]
+}
